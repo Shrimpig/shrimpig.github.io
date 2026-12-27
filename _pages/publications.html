@@ -23,10 +23,14 @@ author_profile: true
     {% endif %}
 
     {% if post.pdf %}
-      <div class="pub-links">
-        <a href="{{ post.pdf | relative_url }}">pdf</a>
-      </div>
+  <div class="pub-links">
+    {% if post.title contains "LiteRSan" %}
+      <span>[pdf Coming Soon]</span>
+    {% else %}
+      <a href="{{ post.pdf | relative_url }}">pdf</a>
     {% endif %}
+  </div>
+{% endif %}
   </div>
 {% endfor %}
 

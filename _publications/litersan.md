@@ -4,8 +4,8 @@ authors: "<strong>Tianrou Xia</strong>, Kaiming Huang, Dongyeon Yu, Yuseok Jeon,
 pdf: "/files/litersan.pdf"
 pdf: [PDF Coming Soon]
 permalink: /publication/litersan.md/
-date: 2026-12-01
-venue: 'Network and DistributedSystem SecuritySymposium (NDSS 2027).'
+date: 2027-03-22
+venue: 'Network and DistributedSystem SecuritySymposium (NDSS 2027)'
 paperurl: 'https://shrimpig.github.io/files/litersan.pdf'
 ---
 __Abstract__  

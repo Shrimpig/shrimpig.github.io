@@ -2,8 +2,9 @@
 title: "LiteRSan: Lightweight Memory Safety Via Rust-specific Program Analysis"
 authors: "<strong>Tianrou Xia</strong>, Kaiming Huang, Dongyeon Yu, Yuseok Jeon, Jie Zhou, Dinghao Wu, Taegyu Kim"
 pdf: "/files/litersan.pdf"
+pdf: [PDF Coming Soon]
 permalink: /publication/litersan.md/
-date: 2025-09-19
+date: 2026-12-01
 venue: 'Network and DistributedSystem SecuritySymposium (NDSS 2027).'
 paperurl: 'https://shrimpig.github.io/files/litersan.pdf'
 ---

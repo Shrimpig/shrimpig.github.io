@@ -4,7 +4,7 @@ authors: "<strong>Tianrou Xia</strong>, Hong Hu, Dinghao Wu"
 pdf: "/files/deeptype.pdf"
 permalink: /publication/deeptype.md/
 date: 2024-08-14
-venue: "33rd USENIX Security Symposium (USENIX Security 24)."
+venue: "33rd USENIX Security Symposium (USENIX Security 24)"
 paperurl: "https://github.com/Shrimpig/shrimpig.github.io/blob/master/files/deeptype.pdf"
 ---
 __Abstract__  
